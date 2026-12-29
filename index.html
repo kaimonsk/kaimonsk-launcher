@@ -3,21 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Каймонск RP • Скачать лаунчер</title>
+  <title>Каймонск RP</title>
   <style>
     :root {
-      --bg: #0c1016;
-      --card: #141b24;
-      --border: #202c3b;
-      --accent: #00b4c5;
-      --accent-hover: #0095a3;
-      --text: #eef3f8;
-      --muted: #93a4b8;
+      --card: rgba(34, 37, 42, 0.92);
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #e84d27;
+      --accent-hover: #cf3d1a;
+      --text: #f2f4f7;
+      --muted: #b8c0ca;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at top, #132232 0%, var(--bg) 55%);
+      background: linear-gradient(180deg, #cfd4da 0%, #7d828a 46%, #d9522c 82%, #c43218 100%);
       color: var(--text);
       min-height: 100vh;
       display: flex;
@@ -27,27 +26,15 @@
     }
     .wrap {
       width: 100%;
-      max-width: 720px;
+      max-width: 700px;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 36px 34px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      border-radius: 16px;
+      padding: 34px 32px;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.35);
     }
-    .badge {
-      display: inline-block;
-      background: rgba(0, 180, 197, 0.14);
-      color: var(--accent);
-      border: 1px solid rgba(0, 180, 197, 0.35);
-      border-radius: 999px;
-      padding: 5px 14px;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      margin-bottom: 14px;
-    }
-    h1 { font-size: 34px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 10px; }
-    .sub { color: var(--muted); font-size: 15px; line-height: 1.55; margin-bottom: 26px; }
+    h1 { font-size: 34px; font-weight: 800; letter-spacing: 0.4px; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 15px; line-height: 1.5; margin-bottom: 24px; }
     .dl-btn {
       display: inline-flex;
       align-items: center;
@@ -56,10 +43,10 @@
       width: 100%;
       padding: 16px 24px;
       background: var(--accent);
-      color: #071014;
+      color: #ffffff;
       text-decoration: none;
       font-size: 18px;
-      font-weight: 800;
+      font-weight: 700;
       border-radius: 12px;
       transition: background 0.15s ease, transform 0.1s ease;
     }
@@ -72,69 +59,68 @@
     }
     .steps {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
       gap: 12px;
-      margin-top: 28px;
+      margin-top: 26px;
     }
     .step {
-      background: #0f141c;
+      background: rgba(22, 24, 28, 0.75);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 16px;
+      padding: 15px;
     }
     .step-num {
-      color: var(--accent);
+      color: #ff7752;
       font-weight: 800;
-      font-size: 13px;
-      margin-bottom: 6px;
+      font-size: 12px;
+      margin-bottom: 5px;
     }
     .step-title { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
     .step-desc { color: var(--muted); font-size: 13px; line-height: 1.45; }
     .note {
-      margin-top: 22px;
-      padding: 14px 16px;
-      background: rgba(255, 255, 255, 0.03);
+      margin-top: 20px;
+      padding: 13px 15px;
+      background: rgba(255, 255, 255, 0.04);
       border-left: 3px solid var(--accent);
       border-radius: 8px;
       color: var(--muted);
       font-size: 13px;
-      line-height: 1.5;
+      line-height: 1.45;
     }
   </style>
 </head>
 <body>
   <main class="wrap">
-    <span class="badge">1986 • MINECRAFT 1.21.1 • NEOFORGE 21.1.268</span>
     <h1>КАЙМОНСК RP</h1>
     <p class="sub">
-      Официальный лаунчер проекта. Автоматически устанавливает Java 21, NeoForge, актуальную сборку модов и подключает к серверу в один клик.
+      Лаунчер для входа на сервер. Скачай, впиши ник и заходи, все моды подтянутся сами.
     </p>
 
     <a class="dl-btn" href="https://github.com/kaimonsk/kaimonsk-launcher/releases/download/pack-v1/KaimonskLauncher.exe">
-      ⬇ Скачать KaimonskLauncher.exe (Windows)
+      Скачать лаунчер для Windows
     </a>
-    <div class="meta">Версия v1.1 • Вход на сервер доступен только через официальный лаунчер</div>
+    <div class="meta">На сервер пускает только через этот лаунчер</div>
 
     <section class="steps">
       <div class="step">
-        <div class="step-num">ШАГ 1</div>
-        <div class="step-title">Запусти лаунчер</div>
-        <div class="step-desc">Открой скачанный <b>KaimonskLauncher.exe</b> (отдельно Java ставить не нужно).</div>
+        <div class="step-num">1. ЗАПУСК</div>
+        <div class="step-title">Открой файл</div>
+        <div class="step-desc">Запусти <b>KaimonskLauncher.exe</b>, отдельно ничего ставить не надо.</div>
       </div>
       <div class="step">
-        <div class="step-num">ШАГ 2</div>
-        <div class="step-title">Введи ник</div>
-        <div class="step-desc">Укажи свой игровой ник (латиница, цифры, <code>_</code>) и выдели от 6 ГБ RAM.</div>
+        <div class="step-num">2. НИК И ПАМЯТЬ</div>
+        <div class="step-title">Впиши ник</div>
+        <div class="step-desc">Укажи свой игровой ник и выбери сколько памяти отдать игре.</div>
       </div>
       <div class="step">
-        <div class="step-num">ШАГ 3</div>
-        <div class="step-title">Нажми «ИГРАТЬ»</div>
-        <div class="step-desc">Сборка скачается сама при первом запуске и сразу зайдёт на сервер.</div>
+        <div class="step-num">3. В ИГРУ</div>
+        <div class="step-title">Жми ИГРАТЬ</div>
+        <div class="step-desc">Сборка скачается при первом старте и сразу закинет на сервер.</div>
       </div>
     </section>
 
     <div class="note">
-      Если Windows SmartScreen покажет предупреждение для нового файла — нажмите <b>«Подробнее» → «Выполнить в любом случае»</b>.
+      Если Windows ругнётся на новый файл, нажми <b>Подробнее</b> и <b>Выполнить в любом случае</b>.
     </div>
   </main>
 </body>
