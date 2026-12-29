@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каймонск RP • Скачать лаунчер</title>
+  <style>
+    :root {
+      --bg: #0c1016;
+      --card: #141b24;
+      --border: #202c3b;
+      --accent: #00b4c5;
+      --accent-hover: #0095a3;
+      --text: #eef3f8;
+      --muted: #93a4b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #132232 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 720px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 34px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 180, 197, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(0, 180, 197, 0.35);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 34px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 15px; line-height: 1.55; margin-bottom: 26px; }
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 24px;
+      background: var(--accent);
+      color: #071014;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 800;
+      border-radius: 12px;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .dl-btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .meta {
+      margin-top: 10px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .step {
+      background: #0f141c;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .step-num {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+    .step-title { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+    .step-desc { color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .note {
+      margin-top: 22px;
+      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">1986 • MINECRAFT 1.21.1 • NEOFORGE 21.1.268</span>
+    <h1>КАЙМОНСК RP</h1>
+    <p class="sub">
+      Официальный лаунчер проекта. Автоматически устанавливает Java 21, NeoForge, актуальную сборку модов и подключает к серверу в один клик.
+    </p>
+
+    <a class="dl-btn" href="https://github.com/kaimonsk/kaimonsk-launcher/releases/download/pack-v1/KaimonskLauncher.exe">
+      ⬇ Скачать KaimonskLauncher.exe (Windows)
+    </a>
+    <div class="meta">Версия v1.1 • Вход на сервер доступен только через официальный лаунчер</div>
+
+    <section class="steps">
+      <div class="step">
+        <div class="step-num">ШАГ 1</div>
+        <div class="step-title">Запусти лаунчер</div>
+        <div class="step-desc">Открой скачанный <b>KaimonskLauncher.exe</b> (отдельно Java ставить не нужно).</div>
+      </div>
+      <div class="step">
+        <div class="step-num">ШАГ 2</div>
+        <div class="step-title">Введи ник</div>
+        <div class="step-desc">Укажи свой игровой ник (латиница, цифры, <code>_</code>) и выдели от 6 ГБ RAM.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">ШАГ 3</div>
+        <div class="step-title">Нажми «ИГРАТЬ»</div>
+        <div class="step-desc">Сборка скачается сама при первом запуске и сразу зайдёт на сервер.</div>
+      </div>
+    </section>
+
+    <div class="note">
+      Если Windows SmartScreen покажет предупреждение для нового файла — нажмите <b>«Подробнее» → «Выполнить в любом случае»</b>.
+    </div>
+  </main>
+</body>
+</html>
